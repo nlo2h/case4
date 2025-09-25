@@ -1,0 +1,121 @@
+﻿  main_test.cpp
+E:\Files\Programing\PracticeTests\packages\googletest.1.8.3\build\native\include\gtest\gtest-message.h(224,52): warning C4251: 'testing::Message::ss_': 'testing::internal::scoped_ptr<std::stringstream>' needs to have dll-interface to be used by clients of 'testing::Message'
+  (compiling source file 'main_test.cpp')
+      E:\Files\Programing\PracticeTests\packages\googletest.1.8.3\build\native\include\gtest\internal\gtest-port.h(1121,7):
+      see declaration of 'testing::internal::scoped_ptr<std::stringstream>'
+  
+E:\Files\Programing\PracticeTests\packages\googletest.1.8.3\build\native\include\gtest\internal\gtest-filepath.h(200,15): warning C4251: 'testing::internal::FilePath::pathname_': 'std::basic_string<char,std::char_traits<char>,std::allocator<char>>' needs to have dll-interface to be used by clients of 'testing::internal::FilePath'
+  (compiling source file 'main_test.cpp')
+      E:\Programs\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\xstring(527,7):
+      see declaration of 'std::basic_string<char,std::char_traits<char>,std::allocator<char>>'
+  
+E:\Files\Programing\PracticeTests\packages\googletest.1.8.3\build\native\include\gtest\internal\gtest-internal.h(148,61): warning C4275: non dll-interface class 'std::runtime_error' used as base for dll-interface class 'testing::internal::GoogleTestFailureException'
+  (compiling source file 'main_test.cpp')
+      E:\Programs\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\stdexcept(100,19):
+      see declaration of 'std::runtime_error'
+      E:\Files\Programing\PracticeTests\packages\googletest.1.8.3\build\native\include\gtest\internal\gtest-internal.h(148,18):
+      see declaration of 'testing::internal::GoogleTestFailureException'
+  
+E:\Files\Programing\PracticeTests\packages\googletest.1.8.3\build\native\include\gtest\internal\gtest-internal.h(589,22): warning C4251: 'testing::internal::TypedTestCasePState::registered_tests_': 'std::map<std::string,testing::internal::CodeLocation,std::less<std::string>,std::allocator<std::pair<const std::string,testing::internal::CodeLocation>>>' needs to have dll-interface to be used by clients of 'testing::internal::TypedTestCasePState'
+  (compiling source file 'main_test.cpp')
+      E:\Programs\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\map(72,7):
+      see declaration of 'std::map<std::string,testing::internal::CodeLocation,std::less<std::string>,std::allocator<std::pair<const std::string,testing::internal::CodeLocation>>>'
+  
+E:\Files\Programing\PracticeTests\packages\googletest.1.8.3\build\native\include\gtest\internal\gtest-death-test-internal.h(134,22): warning C4251: 'testing::internal::DeathTest::last_death_test_message_': 'std::basic_string<char,std::char_traits<char>,std::allocator<char>>' needs to have dll-interface to be used by clients of 'testing::internal::DeathTest'
+  (compiling source file 'main_test.cpp')
+      E:\Programs\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\xstring(527,7):
+      see declaration of 'std::basic_string<char,std::char_traits<char>,std::allocator<char>>'
+  
+E:\Files\Programing\PracticeTests\packages\googletest.1.8.3\build\native\include\gtest\gtest-test-part.h(111,15): warning C4251: 'testing::TestPartResult::file_name_': 'std::basic_string<char,std::char_traits<char>,std::allocator<char>>' needs to have dll-interface to be used by clients of 'testing::TestPartResult'
+  (compiling source file 'main_test.cpp')
+      E:\Programs\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\xstring(527,7):
+      see declaration of 'std::basic_string<char,std::char_traits<char>,std::allocator<char>>'
+  
+E:\Files\Programing\PracticeTests\packages\googletest.1.8.3\build\native\include\gtest\gtest-test-part.h(115,15): warning C4251: 'testing::TestPartResult::summary_': 'std::basic_string<char,std::char_traits<char>,std::allocator<char>>' needs to have dll-interface to be used by clients of 'testing::TestPartResult'
+  (compiling source file 'main_test.cpp')
+      E:\Programs\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\xstring(527,7):
+      see declaration of 'std::basic_string<char,std::char_traits<char>,std::allocator<char>>'
+  
+E:\Files\Programing\PracticeTests\packages\googletest.1.8.3\build\native\include\gtest\gtest-test-part.h(116,15): warning C4251: 'testing::TestPartResult::message_': 'std::basic_string<char,std::char_traits<char>,std::allocator<char>>' needs to have dll-interface to be used by clients of 'testing::TestPartResult'
+  (compiling source file 'main_test.cpp')
+      E:\Programs\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\xstring(527,7):
+      see declaration of 'std::basic_string<char,std::char_traits<char>,std::allocator<char>>'
+  
+E:\Files\Programing\PracticeTests\packages\googletest.1.8.3\build\native\include\gtest\gtest-test-part.h(140,31): warning C4251: 'testing::TestPartResultArray::array_': 'std::vector<testing::TestPartResult,std::allocator<testing::TestPartResult>>' needs to have dll-interface to be used by clients of 'testing::TestPartResultArray'
+  (compiling source file 'main_test.cpp')
+      E:\Programs\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\vector(429,7):
+      see declaration of 'std::vector<testing::TestPartResult,std::allocator<testing::TestPartResult>>'
+  
+E:\Files\Programing\PracticeTests\packages\googletest.1.8.3\build\native\include\gtest\gtest-test-part.h(162,14): warning C4275: non dll-interface class 'testing::TestPartResultReporterInterface' used as base for dll-interface class 'testing::internal::HasNewFatalFailureHelper'
+  (compiling source file 'main_test.cpp')
+      E:\Files\Programing\PracticeTests\packages\googletest.1.8.3\build\native\include\gtest\gtest-test-part.h(146,7):
+      see declaration of 'testing::TestPartResultReporterInterface'
+      E:\Files\Programing\PracticeTests\packages\googletest.1.8.3\build\native\include\gtest\gtest-test-part.h(161,18):
+      see declaration of 'testing::internal::HasNewFatalFailureHelper'
+  
+E:\Files\Programing\PracticeTests\packages\googletest.1.8.3\build\native\include\gtest\gtest.h(335,40): warning C4251: 'testing::AssertionResult::message_': 'testing::internal::scoped_ptr<std::string>' needs to have dll-interface to be used by clients of 'testing::AssertionResult'
+  (compiling source file 'main_test.cpp')
+      E:\Files\Programing\PracticeTests\packages\googletest.1.8.3\build\native\include\gtest\internal\gtest-port.h(1121,7):
+      see declaration of 'testing::internal::scoped_ptr<std::string>'
+  
+E:\Files\Programing\PracticeTests\packages\googletest.1.8.3\build\native\include\gtest\gtest.h(455,51): warning C4251: 'testing::Test::gtest_flag_saver_': 'testing::internal::scoped_ptr<testing::internal::GTestFlagSaver>' needs to have dll-interface to be used by clients of 'testing::Test'
+  (compiling source file 'main_test.cpp')
+      E:\Files\Programing\PracticeTests\packages\googletest.1.8.3\build\native\include\gtest\internal\gtest-port.h(1121,7):
+      see declaration of 'testing::internal::scoped_ptr<testing::internal::GTestFlagSaver>'
+  
+E:\Files\Programing\PracticeTests\packages\googletest.1.8.3\build\native\include\gtest\gtest.h(621,31): warning C4251: 'testing::TestResult::test_part_results_': 'std::vector<testing::TestPartResult,std::allocator<testing::TestPartResult>>' needs to have dll-interface to be used by clients of 'testing::TestResult'
+  (compiling source file 'main_test.cpp')
+      E:\Programs\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\vector(429,7):
+      see declaration of 'std::vector<testing::TestPartResult,std::allocator<testing::TestPartResult>>'
+  
+E:\Files\Programing\PracticeTests\packages\googletest.1.8.3\build\native\include\gtest\gtest.h(623,29): warning C4251: 'testing::TestResult::test_properties_': 'std::vector<testing::TestProperty,std::allocator<testing::TestProperty>>' needs to have dll-interface to be used by clients of 'testing::TestResult'
+  (compiling source file 'main_test.cpp')
+      E:\Programs\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\vector(429,7):
+      see declaration of 'std::vector<testing::TestProperty,std::allocator<testing::TestProperty>>'
+  
+E:\Files\Programing\PracticeTests\packages\googletest.1.8.3\build\native\include\gtest\gtest.h(751,21): warning C4251: 'testing::TestInfo::test_case_name_': 'std::basic_string<char,std::char_traits<char>,std::allocator<char>>' needs to have dll-interface to be used by clients of 'testing::TestInfo'
+  (compiling source file 'main_test.cpp')
+      E:\Programs\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\xstring(527,7):
+      see declaration of 'std::basic_string<char,std::char_traits<char>,std::allocator<char>>'
+  
+E:\Files\Programing\PracticeTests\packages\googletest.1.8.3\build\native\include\gtest\gtest.h(752,21): warning C4251: 'testing::TestInfo::name_': 'std::basic_string<char,std::char_traits<char>,std::allocator<char>>' needs to have dll-interface to be used by clients of 'testing::TestInfo'
+  (compiling source file 'main_test.cpp')
+      E:\Programs\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\xstring(527,7):
+      see declaration of 'std::basic_string<char,std::char_traits<char>,std::allocator<char>>'
+  
+E:\Files\Programing\PracticeTests\packages\googletest.1.8.3\build\native\include\gtest\gtest.h(755,51): warning C4251: 'testing::TestInfo::type_param_': 'testing::internal::scoped_ptr<const std::string>' needs to have dll-interface to be used by clients of 'testing::TestInfo'
+  (compiling source file 'main_test.cpp')
+      E:\Files\Programing\PracticeTests\packages\googletest.1.8.3\build\native\include\gtest\internal\gtest-port.h(1121,7):
+      see declaration of 'testing::internal::scoped_ptr<const std::string>'
+  
+E:\Files\Programing\PracticeTests\packages\googletest.1.8.3\build\native\include\gtest\gtest.h(758,51): warning C4251: 'testing::TestInfo::value_param_': 'testing::internal::scoped_ptr<const std::string>' needs to have dll-interface to be used by clients of 'testing::TestInfo'
+  (compiling source file 'main_test.cpp')
+      E:\Files\Programing\PracticeTests\packages\googletest.1.8.3\build\native\include\gtest\internal\gtest-port.h(1121,7):
+      see declaration of 'testing::internal::scoped_ptr<const std::string>'
+  
+E:\Files\Programing\PracticeTests\packages\googletest.1.8.3\build\native\include\gtest\gtest.h(759,26): warning C4251: 'testing::TestInfo::location_': 'testing::internal::CodeLocation' needs to have dll-interface to be used by clients of 'testing::TestInfo'
+  (compiling source file 'main_test.cpp')
+      E:\Files\Programing\PracticeTests\packages\googletest.1.8.3\build\native\include\gtest\internal\gtest-internal.h(504,8):
+      see declaration of 'testing::internal::CodeLocation'
+  
+E:\Files\Programing\PracticeTests\packages\googletest.1.8.3\build\native\include\gtest\gtest.h(931,15): warning C4251: 'testing::TestCase::name_': 'std::basic_string<char,std::char_traits<char>,std::allocator<char>>' needs to have dll-interface to be used by clients of 'testing::TestCase'
+  (compiling source file 'main_test.cpp')
+      E:\Programs\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\xstring(527,7):
+      see declaration of 'std::basic_string<char,std::char_traits<char>,std::allocator<char>>'
+  
+E:\Files\Programing\PracticeTests\packages\googletest.1.8.3\build\native\include\gtest\gtest.h(934,51): warning C4251: 'testing::TestCase::type_param_': 'testing::internal::scoped_ptr<const std::string>' needs to have dll-interface to be used by clients of 'testing::TestCase'
+  (compiling source file 'main_test.cpp')
+      E:\Files\Programing\PracticeTests\packages\googletest.1.8.3\build\native\include\gtest\internal\gtest-port.h(1121,7):
+      see declaration of 'testing::internal::scoped_ptr<const std::string>'
+  
+E:\Files\Programing\PracticeTests\packages\googletest.1.8.3\build\native\include\gtest\gtest.h(937,26): warning C4251: 'testing::TestCase::test_info_list_': 'std::vector<testing::TestInfo *,std::allocator<testing::TestInfo *>>' needs to have dll-interface to be used by clients of 'testing::TestCase'
+  (compiling source file 'main_test.cpp')
+      E:\Programs\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\vector(429,7):
+      see declaration of 'std::vector<testing::TestInfo *,std::allocator<testing::TestInfo *>>'
+  
+E:\Files\Programing\PracticeTests\packages\googletest.1.8.3\build\native\include\gtest\gtest.h(941,20): warning C4251: 'testing::TestCase::test_indices_': 'std::vector<int,std::allocator<int>>' needs to have dll-interface to be used by clients of 'testing::TestCase'
+  (compiling source file 'main_test.cpp')
+      E:\Programs\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\vector(429,7):
+      see declaration of 'std::vector<int,std::allocator<int>>'
+  
+  PracticeTests.vcxproj -> E:\Files\Programing\PracticeTests\x64\Debug\PracticeTests.exe
